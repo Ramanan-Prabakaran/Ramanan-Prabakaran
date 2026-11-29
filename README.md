@@ -98,20 +98,10 @@ An AI assistant project exploring intelligent interactions, agent workflows, and
 
 **Focus:** AI Agents · LLM Integration · Intelligent Workflows
 
-### ☕ QA Coffee Break
-A testing community platform concept featuring interactive QA challenges, bug-hunting activities, and learning experiences.
-
-**Focus:** Software Testing · QA Community · Interactive Learning
-
 ### 📊 QA Defect Prediction API
 An AI/ML-powered solution exploring defect prediction using software quality metrics and machine learning.
 
 **Focus:** Machine Learning · Defect Prediction · Quality Analytics
-
-### 🤖 Jessie QA Bot
-An AI-powered QA assistant concept designed to explore intelligent testing support and quality engineering workflows.
-
-**Focus:** AI-Assisted Testing · QA Automation · Intelligent Assistance
 
 > These are private projects under active development. Source code and implementation details are not publicly available at this time.
 
