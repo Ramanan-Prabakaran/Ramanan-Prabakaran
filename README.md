@@ -115,6 +115,7 @@ An AI/ML-powered solution exploring defect prediction using software quality met
 - 🏆 **Challenge Winner – AI-Powered Test Automation** – ShiftSync / Tricentis.
 - 🌟 **Spotlight Achiever** – Tricentis.
 - 🚀 **SelectorsHub Ambassador**.
+- 🚀 **Pirates of Bugs Ambassador**.
 - 📜 **Oracle Certified**.
 
 Always learning, contributing, experimenting, and sharing knowledge with the testing community.
