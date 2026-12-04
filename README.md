@@ -42,6 +42,7 @@ I work at the intersection of Quality Engineering, Test Automation, and AI-drive
 
 ### AI & Intelligent Testing
 
+![DeepEval](https://img.shields.io/badge/DeepEval-7C3AED?style=flat-square)
 ![Promptfoo](https://img.shields.io/badge/Promptfoo-412991?style=flat-square)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
