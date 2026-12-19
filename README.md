@@ -125,7 +125,7 @@ Always learning, contributing, experimenting, and sharing knowledge with the tes
 
 ## 📈 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ramanan-Prabakaran&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ramanan-Prabakaran&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ramanan-Prabakaran&layout=compact&theme=tokyonight&hide_border=true)
 
